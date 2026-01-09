@@ -19,8 +19,8 @@ export const BottomNavigation = ({ activeTab, onTabChange }: BottomNavigationPro
       icon: Plus,
     },
     {
-      id: 'reports',
-      label: 'Laporan',
+      id: 'history',
+      label: 'History',
       icon: BarChart3,
     },
     {

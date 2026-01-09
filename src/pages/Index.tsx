@@ -1,12 +1,11 @@
 import { useState, useMemo } from "react";
 import { BalanceCard } from "@/components/BalanceCard";
 import { QuickStats } from "@/components/QuickStats";
-import { RecentTransactions } from "@/components/RecentTransactions";
 import { ExpenseChart } from "@/components/ExpenseChart";
 import { TrendChart } from "@/components/TrendChart";
 import { BottomNavigation } from "@/components/BottomNavigation";
 import { AddTransaction } from "@/pages/AddTransaction";
-import { Reports } from "@/pages/Reports";
+import HistoryPage from "@/pages/History";
 import { Profile } from "@/pages/Profile";
 import { useTransactions } from "@/hooks/useTransactions";
 
@@ -103,14 +102,13 @@ const Index = () => {
               <TrendChart data={trendData} />
             </div>
 
-            {/* Recent Transactions */}
-            <RecentTransactions transactions={transactions} />
+            {/* Recent Transactions have been removed */}
           </div>
         );
       case 'add':
         return <AddTransaction />;
-      case 'reports':
-        return <Reports />;
+      case 'history':
+        return <HistoryPage />;
       case 'profile':
         return <Profile />;
       default:
