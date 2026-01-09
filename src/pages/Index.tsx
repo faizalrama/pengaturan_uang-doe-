@@ -8,6 +8,7 @@ import { BottomNavigation } from "@/components/BottomNavigation";
 import { AddTransaction } from "@/pages/AddTransaction";
 import { Reports } from "@/pages/Reports";
 import { Profile } from "@/pages/Profile";
+import { History } from "@/pages/History";
 import { useTransactions } from "@/hooks/useTransactions";
 
 const Index = () => {
@@ -109,6 +110,8 @@ const Index = () => {
         );
       case 'add':
         return <AddTransaction />;
+      case 'history':
+        return <History />;
       case 'reports':
         return <Reports />;
       case 'profile':

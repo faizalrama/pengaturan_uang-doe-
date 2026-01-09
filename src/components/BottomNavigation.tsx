@@ -1,4 +1,4 @@
-import { Home, Plus, BarChart3, Settings } from "lucide-react";
+import { Home, Plus, BarChart3, Settings, History } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface BottomNavigationProps {
@@ -12,6 +12,11 @@ export const BottomNavigation = ({ activeTab, onTabChange }: BottomNavigationPro
       id: 'dashboard',
       label: 'Dashboard',
       icon: Home,
+    },
+    {
+        id: 'history',
+        label: 'History',
+        icon: History,
     },
     {
       id: 'add',
@@ -32,7 +37,7 @@ export const BottomNavigation = ({ activeTab, onTabChange }: BottomNavigationPro
 
   return (
     <div className="fixed bottom-0 left-0 right-0 bg-card border-t border-border shadow-large">
-      <div className="grid grid-cols-4 max-w-md mx-auto">
+      <div className="grid grid-cols-5 max-w-md mx-auto">
         {tabs.map((tab) => (
           <button
             key={tab.id}
